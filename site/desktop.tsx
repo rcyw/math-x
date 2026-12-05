@@ -151,23 +151,6 @@ function Content({ window: win, desktop }: AppWindowProps) {
   );
 }
 
-function MathIcon() {
-  return (
-    <svg
-      width="16"
-      height="16"
-      viewBox="0 0 16 16"
-      shapeRendering="crispEdges"
-      aria-hidden="true"
-    >
-      <path fill="#292739" d="M2 1h12v1h1v12h-1v1H2v-1H1V2h1z" />
-      <path fill="#665883" d="M2 2h12v12H2z" />
-      <path fill="#afa3c4" d="M2 2h12v1H3v11H2z" />
-      <path fill="#fff8e8" d="M4 4h9v2h-2v5h2v1h-3v-1H9V6H7v5H6v1H4v-2h1V6H4z" />
-    </svg>
-  );
-}
-
 function Shell() {
   const [strip, setStrip] = useState(() => {
     try {
@@ -196,7 +179,9 @@ function Shell() {
   }));
   return (
     <Desktop
-      systemMenuIcon={<MathIcon />}
+      systemMenuIcon={
+        <img src={document.querySelector<HTMLLinkElement>('link[rel="icon"]')!.href} width={16} height={16} alt="" />
+      }
       systemMenuLabel="Math-X"
       apps={apps}
       icons={apps.map((app) => ({

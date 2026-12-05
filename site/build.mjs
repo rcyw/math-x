@@ -57,7 +57,7 @@ function writePage(page, {
   const windowTitle = app === "Notebooks" && !directory ? app + " · " + page.title : app;
   const html = `<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${escape(page.title)} · Math-X</title><link rel="icon" href="${assets}/folder.svg"><link rel="stylesheet" href="${assets}/desktop.css"><script src="${assets}/preferences.js"></script></head>
+<title>${escape(page.title)} · Math-X</title><link rel="icon" type="image/svg+xml" href="${assets}/math-x.svg"><link rel="stylesheet" href="${assets}/desktop.css"><script src="${assets}/preferences.js"></script></head>
 <body data-app="${app}" data-window-title="${escape(windowTitle)}" data-courses="${here(courses.route)}" data-notebooks="${here(notebooks.route)}">
 <div id="shell"></div><main id="reader" class="blog-window">
 <nav class="blog-toolbar" aria-label="Study navigation">${nav("Courses", courses)}${nav("Notebooks", notebooks)}<div class="blog-toolbar-actions">${actions.join(" ")}</div></nav>
@@ -136,7 +136,8 @@ await bundle({
   assetNames: "fonts/[name]-[hash]", define: { "process.env.NODE_ENV": '"production"' },
 });
 for (const [source, target] of [
-  ["folder.svg", "folder.svg"], ["vendor/desk/reading-preferences.js", "preferences.js"],
+  ["folder.svg", "folder.svg"], ["math-x.svg", "math-x.svg"],
+  ["vendor/desk/reading-preferences.js", "preferences.js"],
   ["diagrams.js", "diagrams.js"], ["node_modules/mermaid/dist/mermaid.min.js", "mermaid.min.js"],
 ]) copy(path.join(site, source), "assets/" + target);
 
