@@ -151,7 +151,7 @@ function Content({ window: win, desktop }: AppWindowProps) {
   );
 }
 
-function StudyBookIcon() {
+function MathIcon() {
   return (
     <svg
       width="16"
@@ -160,15 +160,10 @@ function StudyBookIcon() {
       shapeRendering="crispEdges"
       aria-hidden="true"
     >
-      <path fill="#292739" d="M3 1h11v10h-1v2h1v2H3v-1H2V2h1z" />
-      <path fill="#665883" d="M3 2h10v8H4v1H3z" />
-      <path fill="#afa3c4" d="M4 2h1v8H4z" />
-      <path
-        fill="#fff8e8"
-        d="M6 3h1v1h1v1h1V4h1V3h1v2h-1v1H9v1h1v1h1v1h-2V8H8V7H7v1H6V7h1V6h1V5H7V4H6z"
-      />
-      <path fill="#fcf8e9" d="M4 11h8v2H4z" />
-      <path fill="#bcb6ac" d="M4 13h8v1H4z" />
+      <path fill="#292739" d="M2 1h12v1h1v12h-1v1H2v-1H1V2h1z" />
+      <path fill="#665883" d="M2 2h12v12H2z" />
+      <path fill="#afa3c4" d="M2 2h12v1H3v11H2z" />
+      <path fill="#fff8e8" d="M4 4h9v2h-2v5h2v1h-3v-1H9V6H7v5H6v1H4v-2h1V6H4z" />
     </svg>
   );
 }
@@ -201,7 +196,8 @@ function Shell() {
   }));
   return (
     <Desktop
-      systemMenuIcon={<StudyBookIcon />}
+      systemMenuIcon={<MathIcon />}
+      systemMenuLabel="Math-X"
       apps={apps}
       icons={apps.map((app) => ({
         id: app.id,
@@ -222,7 +218,14 @@ function Shell() {
       onAbout={() =>
         api.dialog({
           title: "About Math-X",
-          message: labels.about,
+          message: (
+            <>
+              <p>{labels.about}</p>
+              <a href={new URL("credits.html", urls.Courses).href} target="_top">
+                {labels.credits}
+              </a>
+            </>
+          ),
         })
       }
       onReady={(value) => {

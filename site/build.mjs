@@ -48,7 +48,6 @@ function writePage(page, {
       : `<button ${attrs} disabled></button>`;
   };
   const actions = [];
-  if (home) actions.push(link(relative(page.route, credits.route), "Credits"));
   if (source) {
     const href = here("sources/" + source);
     actions.push(source.endsWith(".ipynb")

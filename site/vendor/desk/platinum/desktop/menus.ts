@@ -73,7 +73,7 @@ export function createDesktopMenus(
   const defaults: MenuGroup[] = [
     {
       id: 'desktop',
-      label: '◆',
+      label: props.systemMenuLabel ?? 'Desktop',
       items: [
         ...aboutItems,
         ...(aboutItems.length ? [{ separator: true }] : []),

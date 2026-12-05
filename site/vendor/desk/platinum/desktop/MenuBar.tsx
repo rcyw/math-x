@@ -126,7 +126,7 @@ export function MenuBar({
         <button
           key={group.id}
           type="button"
-          aria-label={group.id === 'desktop' ? 'Desktop' : group.label}
+          aria-label={group.label}
           className={`${index === 0 ? 'p9-system-menu' : ''} ${activeMenuId === group.id ? 'is-pressed' : ''}`}
           {...menuButton(group)}
         >

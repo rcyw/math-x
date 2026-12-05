@@ -139,6 +139,7 @@ export interface DesktopProps {
   apps: AppDefinition[];
   icons: DesktopIcon[];
   systemMenuIcon?: ReactNode;
+  systemMenuLabel?: string;
   desktopDecoration?: ReactNode;
   initialLayout?: DesktopLayout;
   initialWindows?: { appId: string; params?: WindowParams; title?: string }[];
