@@ -1,0 +1,14 @@
+numpy
+matplotlib
+pandas
+scipy
+seaborn
+jupyter
+notebook
+sympy
+matplotlib_venn
+statsmodels
+scikit-learn
+plotly
+nbformat
+jinja2

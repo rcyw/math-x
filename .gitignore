@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+data
+tmp.ipynb
+node_modules/
+/site/dist/
+/site/.build-*/
+/site/.preview/

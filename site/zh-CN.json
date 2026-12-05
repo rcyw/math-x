@@ -1,0 +1,14 @@
+{
+  "about": "Math-X · 数学笔记与代码实践",
+  "courses": "数学学习目录",
+  "notebooks": "Notebook 代码实践",
+  "subjects": "学科",
+  "guide": "学习指南",
+  "guideOnly": "仅学习指南",
+  "lessons": " 篇",
+  "planned": "待补充",
+  "relatedNotebook": "配套 Notebook",
+  "relatedLesson": "配套笔记",
+  "credits": "站点来源与许可",
+  "creditsText": "Math-X 的阅读界面沿用 D2L-x 课程站与 Desk 的 Platinum 桌面。下列许可随站点代码、字体和浏览器组件一同分发。"
+}
