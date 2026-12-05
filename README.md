@@ -1,5 +1,7 @@
 # Math-X · 数学笔记与代码实践
 
+**[打开在线课程](https://rcyw.github.io/math-x/)** · [浏览 Notebook 目录](https://rcyw.github.io/math-x/notebooks/index.html)
+
 Math-X 用中文笔记讲解数学概念、公式推导和例题。配套的 Jupyter Notebook 用 Python 做符号运算、绘制函数图像、模拟随机试验。
 
 可以从二次方程读起。当 $c$ 分别取 $-1$、$0$ 和 $1$ 时，方程 $x^2+c=0$ 各有几个不同的实数根？先用判别式预测，再用 Notebook 画图，数一数每条抛物线与横轴的交点。[二次方程笔记](algebra/equations/quadratic-equations.md) · [配套 Notebook](algebra/equations/quadratic-equations.ipynb)
